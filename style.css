@@ -1,0 +1,64 @@
+/* Современный стиль для сайта школы */
+* {margin: 0; padding: 0; box-sizing: border-box;}
+html {scroll-behavior: smooth; overflow-y: scroll;}
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f4f7fb;
+    color: #333;
+    line-height: 1.6;
+    width: 100%;
+    min-width: 100%;
+    overflow-x: hidden;
+    animation: fadeIn 0.5s ease-in-out;
+    position: relative;
+}
+a {text-decoration: none;}
+[data-i18n] {transition: opacity 0.3s ease-in-out;}
+
+/* Шапка */
+header {background: linear-gradient(90deg, #2196f3, #42a5f5); color: white; position: fixed; width: 100%; top: 0; box-shadow: 0 3px 10px rgba(0,0,0,0.15); z-index: 1000;}
+nav {max-width: 1200px; margin: auto; display: flex; justify-content: space-between; align-items: center; padding: 10px 20px; flex-wrap: wrap;}
+.logo-title {display: flex; align-items: center; gap: 10px; max-width: 850px;}
+.logo-title img {height: 45px; width: 45px; border-radius: 50%; object-fit: cover;}
+nav h1 {font-size: 16px; font-weight: bold; line-height: 1.2;}
+nav ul {list-style: none; display: flex; gap: 10px; flex-wrap: wrap;}
+nav a {color: white; font-weight: 500; padding: 8px 12px; border-radius: 6px; transition: background 0.3s;}
+nav a:hover {background: rgba(255, 255, 255, 0.25);}
+.lang-buttons button {margin-left: 5px; padding: 6px 10px; border: none; border-radius: 6px; cursor: pointer; background: white; color: #1976d2; font-weight: bold;}
+
+/* Герой-блок */
+.hero {margin-top: 90px; background: linear-gradient(120deg, #2196f3, #42a5f5); color: white; text-align: center; padding: 80px 20px; border-radius: 0 0 30px 30px;}
+.hero h2 {font-size: 2.4rem; margin-bottom: 10px;}
+
+/* Разделы */
+section {max-width: 1200px; margin: auto; padding: 50px 20px;}
+h2 {margin-bottom: 25px; color: #1976d2; border-left: 6px solid #1976d2; padding-left: 12px; font-size: 1.8rem;}
+
+/* Карточки */
+.cards {display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px;}
+.card {background: white; padding: 20px; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); transition: transform 0.3s, box-shadow 0.3s;}
+.card:hover {transform: translateY(-6px); box-shadow: 0 6px 16px rgba(0,0,0,0.15);}
+
+/* Таблицы */
+table {width: 100%; border-collapse: collapse; margin-top: 15px; background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.08);}
+th, td {padding: 12px; text-align: center; border-bottom: 1px solid #eee;}
+th {background: #1976d2; color: white;}
+tr:hover {background: #f1f8ff;}
+
+/* Галерея */
+.gallery-grid {display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px;}
+.gallery-grid img {width: 100%; border-radius: 12px; transition: transform 0.3s; cursor: pointer;}
+.gallery-grid img:hover {transform: scale(1.05);}
+
+/* Формы */
+form {background: white; padding: 20px; border-radius: 12px; box-shadow: 0 3px 10px rgba(0,0,0,0.08);}
+form input, form textarea {width: 100%; padding: 12px; margin-bottom: 12px; border: 1px solid #ccc; border-radius: 8px; font-size: 1rem;}
+form button {width: 100%; padding: 12px; background: #1976d2; color: white; border: none; border-radius: 8px; font-size: 1rem; cursor: pointer; transition: background 0.3s;}
+form button:hover {background: #1565c0;}
+
+/* Футер */
+footer {text-align: center; background: #1976d2; color: white; padding: 15px; margin-top: 30px; font-size: 0.9rem;}
+footer p {max-width: 900px; margin: auto;}
+
+/* Анимация */
+@keyframes fadeIn { from {opacity: 0;} to {opacity: 1;} }
